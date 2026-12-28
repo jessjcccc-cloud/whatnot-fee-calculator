@@ -1,0 +1,43 @@
+# Whatnot Seller 2026 Fee, Commission & Live Break Profit Calculator
+
+> Free, 100% browser-local calculator for Whatnot US seller fees under the tiered commission structure effective September 21, 2026, plus single-item and live show / card break net profit with CSV export. Fee rules verified 2026-12-28 against the official Whatnot Help Center. Not tax, accounting, or legal advice. Independent site, not affiliated with Whatnot.
+
+Calculator: https://jessjcccc-cloud.github.io/whatnot-fee-calculator/
+Category directory: https://jessjcccc-cloud.github.io/whatnot-fee-calculator/categories/
+Official source: https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees
+
+## Verified US fee rules
+- Standard tier ($0 – $14,999 total sales per four weeks): commission 8.00% for Sports, TCG, Fashion, Other Collectibles and Other; 4.00% for Coins.
+- Commission is calculated on the sale price of the item only; buyer shipping and taxes are not included.
+- Payment processing (US): 2.9% + $0.30 per transaction, on the total order value paid by the buyer, including item price, buyer-paid shipping, and taxes.
+- Tier 6 ($500,000+ per four weeks): Sports/TCG 6.50%, Fashion 4.50%, Other Collectibles 5.00%, Coins 3.50%, Other 4.00%.
+- High-value orders: since January 14, 2026, 0% commission on the portion of the sale price over $1,500 in select categories; sports breaks and Surprise Products excluded. Limited-time promotion. https://help.whatnot.com/hc/en-us/articles/27912945518733-Reduced-Commission-on-High-Value-Orders
+- Giveaways: sellers pay shipping on physical giveaway items. https://help.whatnot.com/hc/articles/11329417780365
+- Early Payout: the official article states no Early Payout fee.
+
+## US commission tiers
+| Vertical | Standard $0 – $14,999 | Tier 1 $15,000 – $34,999 | Tier 2 $35,000 – $49,999 | Tier 3 $50,000 – $99,999 | Tier 4 $100,000 – $249,999 | Tier 5 $250,000 – $499,999 | Tier 6 $500,000+ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sports | 8.00% | 7.75% | 7.50% | 7.25% | 7.00% | 6.75% | 6.50% |
+| TCG | 8.00% | 7.75% | 7.50% | 7.25% | 7.00% | 6.75% | 6.50% |
+| Fashion | 8.00% | 7.00% | 6.50% | 5.50% | 5.00% | 4.50% | 4.50% |
+| Other Collectibles | 8.00% | 7.25% | 6.50% | 6.00% | 5.00% | 5.00% | 5.00% |
+| Coins | 4.00% | 3.90% | 3.80% | 3.70% | 3.60% | 3.55% | 3.50% |
+| Other | 8.00% | 7.00% | 6.50% | 5.50% | 4.00% | 4.00% | 4.00% |
+
+## Category pages
+- [Sports Cards](https://jessjcccc-cloud.github.io/whatnot-fee-calculator/categories/sports-cards.html): Standard commission 8.00%; high-value rule: Sports Singles only (breaks excluded).
+- [Pokémon & TCG Cards](https://jessjcccc-cloud.github.io/whatnot-fee-calculator/categories/pokemon-tcg.html): Standard commission 8.00%; high-value rule: Yes (eligible category).
+- [Coins & Money](https://jessjcccc-cloud.github.io/whatnot-fee-calculator/categories/coins-and-money.html): Standard commission 4.00%; high-value rule: Yes (eligible category).
+- [Sneakers & Streetwear](https://jessjcccc-cloud.github.io/whatnot-fee-calculator/categories/sneakers-and-streetwear.html): Standard commission 8.00%; high-value rule: Not listed as eligible.
+- [Vintage & Thrift Clothing](https://jessjcccc-cloud.github.io/whatnot-fee-calculator/categories/vintage-clothing.html): Standard commission 8.00%; high-value rule: Not listed as eligible.
+- [Comics & Manga](https://jessjcccc-cloud.github.io/whatnot-fee-calculator/categories/comics.html): Standard commission 8.00%; high-value rule: Yes (eligible category).
+- [Electronics](https://jessjcccc-cloud.github.io/whatnot-fee-calculator/categories/electronics.html): Standard commission 8.00%; high-value rule: Not listed as eligible.
+- [Funko & Collectible Toys](https://jessjcccc-cloud.github.io/whatnot-fee-calculator/categories/funko-and-toys.html): Standard commission 8.00%; high-value rule: Yes (eligible category).
+- [Entertainment Cards](https://jessjcccc-cloud.github.io/whatnot-fee-calculator/categories/entertainment-cards.html): Standard commission 8.00%; high-value rule: Yes (eligible category).
+- [Bags & Accessories](https://jessjcccc-cloud.github.io/whatnot-fee-calculator/categories/bags-and-accessories.html): Standard commission 8.00%; high-value rule: Yes (eligible category).
+- [Jewelry & Watches](https://jessjcccc-cloud.github.io/whatnot-fee-calculator/categories/jewelry-and-watches.html): Standard commission 8.00%; high-value rule: Yes (eligible category).
+
+## Related offline tools
+- Jess Dev Tools: https://jess-dev-tools.myshoppex.io
+- All-Access Complete Mega Bundle ($129): https://jess-dev-tools.myshoppex.io/product/all-access-complete-mega-bundle-v2-0-every-offline-tool-n8n-workflow-129-value-397-save-68

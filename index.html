@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whatnot Seller 2026 Fee, Commission &amp; Live Break Profit Calculator</title>
+  <meta name="description" content="Free Whatnot fee calculator for 2026: 8% standard commission, 4% Coins &amp; Money, tiered rates, 2.9% + $0.30 processing on item + shipping + tax, and live show / card break profit with CSV export.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#080c10">
+  <link rel="canonical" href="https://jessjcccc-cloud.github.io/whatnot-fee-calculator/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1116'/%3E%3Crect x='1' y='1' width='30' height='30' rx='6' fill='none' stroke='%23f59e0b' stroke-width='1.5'/%3E%3Cpath d='M8 22V12M14 22V8M20 22v-6M26 22V10' stroke='%23f59e0b' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Whatnot Seller 2026 Fee, Commission &amp; Live Break Profit Calculator">
+  <meta property="og:description" content="Free Whatnot fee calculator for 2026: 8% standard commission, 4% Coins &amp; Money, tiered rates, 2.9% + $0.30 processing on item + shipping + tax, and live show / card break profit with CSV export.">
+  <meta property="og:url" content="https://jessjcccc-cloud.github.io/whatnot-fee-calculator/">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Whatnot Seller 2026 Fee, Commission & Live Break Profit Calculator",
+  "url": "https://jessjcccc-cloud.github.io/whatnot-fee-calculator/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any (web browser)",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Browser-local calculator for Whatnot US seller commission (2026 tiered rates), 2.9% + $0.30 payment processing, and live show / card break net profit with CSV export.",
+  "dateModified": "2026-12-28"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does Whatnot charge sellers in 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For US sellers on the Standard tier (under $15,000 in total sales over four weeks), Whatnot commission is 8% of the item sale price in every vertical except Coins, which is 4%. Payment processing is separate: 2.9% of the total order value paid by the buyer (item price + buyer-paid shipping + taxes) plus $0.30 per transaction."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the 2.9% + $0.30 processing fee charged on shipping and tax?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Whatnot states that payment processing fees are calculated on the total order value paid by the buyer, including the item price, buyer-paid shipping, and taxes, plus a fixed transaction fee. Commission, by contrast, is calculated on the sale price of the item only."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do the September 2026 tiered commission rates work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Since September 21, 2026, your total sales across all categories in a four-week period set a tier, and that tier sets next period's commission rate for each vertical. US rates fall as low as 6.50% for Sports and TCG, 5.00% for Other Collectibles, 4.50% for Fashion, 4.00% for Other and 3.50% for Coins at Tier 6 ($500,000+)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who pays shipping on Whatnot giveaways?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sellers do. Whatnot states that sellers are responsible for shipping costs for physical giveaway items, including international shipping if enabled, and the cost is deducted from the seller's Whatnot balance when the giveaway is run."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Whatnot Fee Calculator",
+      "item": "https://jessjcccc-cloud.github.io/whatnot-fee-calculator/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">Whatnot<span>FeeCalc</span> 2026</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Calculator</a>
+        <a href="index.html#live">Live Break P&amp;L</a>
+        <a href="categories/index.html">Categories</a>
+        <a href="index.html#fees">2026 Fee Table</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap section">
+<p class="kicker">US seller fees · verified 2026-12-28</p>
+<h1>Whatnot Seller 2026 Fee, Commission &amp; Live Break Profit Calculator</h1>
+<p class="sub">Work out Whatnot commission (2026 tiered rates), the 2.9% + $0.30 payment processing fee on item + shipping + tax, giveaway, packaging and shipping-subsidy costs, and your real net profit per item or per live show / card break. Runs 100% in your browser.</p>
+<div class="warn-box"><strong>Not tax, accounting, or legal advice.</strong> Fee rules verified 2026-12-28 against the official <a href="https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees" target="_blank" rel="noopener">Whatnot seller fees</a> Help Center article. Always confirm the rate charged on your orders in Seller Hub.</div>
+
+<div class="tabs" role="tablist">
+  <button class="tab-btn active" id="tabSingle" role="tab" aria-selected="true" type="button">Single Item / Auction / Buy It Now</button>
+  <button class="tab-btn" id="tabLive" role="tab" aria-selected="false" type="button">Live Show / Card Break P&amp;L</button>
+</div>
+
+<section id="single" class="panel" role="tabpanel">
+  <h2 style="margin-top:0">Single-Item Auction / Buy It Now Net Profit</h2>
+  <div class="calc-grid">
+    <div>
+      <div class="form-grid">
+        <div class="field"><label for="category">Category</label><select id="category"><option value="sports-cards">Sports Cards</option><option value="pokemon-tcg">Pokémon &amp; TCG Cards</option><option value="coins-and-money">Coins &amp; Money</option><option value="sneakers-and-streetwear">Sneakers &amp; Streetwear</option><option value="vintage-clothing">Vintage &amp; Thrift Clothing</option><option value="comics">Comics &amp; Manga</option><option value="electronics">Electronics</option><option value="funko-and-toys">Funko &amp; Collectible Toys</option><option value="entertainment-cards">Entertainment Cards</option><option value="bags-and-accessories">Bags &amp; Accessories</option><option value="jewelry-and-watches">Jewelry &amp; Watches</option></select></div>
+        <div class="field"><label for="tier">Commission tier (4-week sales)</label><select id="tier"><option value="0">Standard ($0 – $14,999 / 4 weeks)</option><option value="1">Tier 1 ($15,000 – $34,999 / 4 weeks)</option><option value="2">Tier 2 ($35,000 – $49,999 / 4 weeks)</option><option value="3">Tier 3 ($50,000 – $99,999 / 4 weeks)</option><option value="4">Tier 4 ($100,000 – $249,999 / 4 weeks)</option><option value="5">Tier 5 ($250,000 – $499,999 / 4 weeks)</option><option value="6">Tier 6 ($500,000+ / 4 weeks)</option></select></div>
+        <div class="field" id="verticalWrap"><label for="vertical">Commission vertical</label><select id="vertical"><option value="">Match my Seller Hub rate card…</option><option value="Sports">Sports</option><option value="TCG">TCG</option><option value="Fashion">Fashion</option><option value="Other Collectibles">Other Collectibles</option><option value="Coins">Coins</option><option value="Other">Other</option></select><div class="hint" id="verticalHint"></div></div>
+        <div class="field"><label for="price">Sale price ($)</label><input id="price" type="number" min="0" step="0.01" value="50"></div>
+        <div class="field"><label for="shipping">Buyer-paid shipping ($)</label><input id="shipping" type="number" min="0" step="0.01" value="4.99"></div>
+        <div class="field"><label for="taxRate">Estimated buyer sales tax (%)</label><input id="taxRate" type="number" min="0" step="0.1" value="8.0"><div class="hint">Estimated as % × (sale price + buyer shipping). Processing applies to price + shipping + this tax.</div></div>
+        <div class="field"><label for="cogs">Item cost / COGS ($)</label><input id="cogs" type="number" min="0" step="0.01" value="20"></div>
+        <div class="field"><label for="packaging">Packaging &amp; supplies ($)</label><input id="packaging" type="number" min="0" step="0.01" value="1.50"></div>
+        <div class="field"><label for="subsidy">Seller shipping subsidy ($)</label><input id="subsidy" type="number" min="0" step="0.01" value="0"><div class="hint">Shipping you cover with free / reduced shipping.</div></div>
+        <div class="field"><label for="giveaway">Giveaway cost allocated ($)</label><input id="giveaway" type="number" min="0" step="0.01" value="0"><div class="hint">Giveaway item + giveaway shipping you pay.</div></div>
+        <div class="field"><label for="returnRate">Return / cancellation rate (%)</label><input id="returnRate" type="number" min="0" max="99" step="0.1" value="0"></div>
+      </div>
+      <label class="check"><input type="checkbox" id="highValue"><span id="highValueLabel">Apply high-value rule: 0% commission on the portion of the sale price over $1,500</span></label>
+      <p class="note" id="rateNote"></p>
+    </div>
+    <div>
+      <div class="kpi-grid">
+        <div class="kpi"><div class="kpi-label">Net profit</div><div class="kpi-val" id="netProfit">—</div></div>
+        <div class="kpi"><div class="kpi-label">Net margin</div><div class="kpi-val" id="netMargin">—</div></div>
+        <div class="kpi"><div class="kpi-label">ROI on costs</div><div class="kpi-val" id="roi">—</div></div>
+        <div class="kpi"><div class="kpi-label">Break-even sale price</div><div class="kpi-val" id="breakEven">—</div></div>
+        <div class="kpi"><div class="kpi-label">Total Whatnot fees</div><div class="kpi-val" id="totalFees">—</div></div>
+        <div class="kpi"><div class="kpi-label">Effective fee % of sale</div><div class="kpi-val" id="effectiveFee">—</div></div>
+      </div>
+      <table class="breakdown" id="breakdown">
+        <tbody>
+          <tr><td>Sale price</td><td id="bPrice">—</td></tr>
+          <tr><td>Commission rate applied</td><td id="bRate">—</td></tr>
+          <tr><td>Whatnot commission</td><td id="commission">—</td></tr>
+          <tr><td>Estimated buyer sales tax</td><td id="bTax">—</td></tr>
+          <tr><td>Processing base (price + shipping + tax)</td><td id="bProcBase">—</td></tr>
+          <tr><td>Payment processing (2.9% + $0.30)</td><td id="processing">—</td></tr>
+          <tr class="total"><td>Total Whatnot fees</td><td id="bFees">—</td></tr>
+          <tr><td>Item cost / COGS</td><td id="bCogs">—</td></tr>
+          <tr><td>Packaging &amp; supplies</td><td id="bPack">—</td></tr>
+          <tr><td>Seller shipping subsidy</td><td id="bSub">—</td></tr>
+          <tr><td>Giveaway cost allocated</td><td id="bGive">—</td></tr>
+          <tr><td>Return / cancellation adjustment</td><td id="bRet">—</td></tr>
+          <tr class="total"><td>Net profit</td><td id="bNet">—</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Model: expected net = (1 − return rate) × (sale price − commission − processing) − COGS − packaging − shipping subsidy − giveaway cost. Buyer-paid shipping is not seller income; it only increases the processing-fee base. Return rate is your own estimate, not a Whatnot fee.</p>
+    </div>
+  </div>
+</section>
+
+<section id="live" class="panel" role="tabpanel" hidden>
+  <h2 style="margin-top:0">Live Show / Card Break Profit &amp; Break-Even</h2>
+  <p class="sub">Add each box, lot or group of break spots. Each unit/spot sold is treated as one order, so the $0.30 processing fee applies once per unit.</p>
+  <div class="controls-row">
+    <div style="display:flex;flex-wrap:wrap;gap:8px">
+      <button class="btn btn-outline" id="addRow" type="button">+ Add row</button>
+      <button class="btn btn-outline" id="loadSample" type="button">Load sample 4-lot card break</button>
+      <button class="btn btn-outline" id="clearRows" type="button">Clear rows</button>
+    </div>
+    <button class="btn btn-primary" id="exportCsv" type="button">⬇ Export CSV worksheet</button>
+  </div>
+  <div class="table-scroll"><table class="live-table" id="liveTable">
+    <thead><tr><th>Box / Lot</th><th>Category</th><th>Units / spots sold</th><th>Avg price / spot ($)</th><th>Box / lot COGS ($)</th><th>Buyer shipping / order ($)</th><th>Supplies ($)</th><th>Row sales ($)</th><th></th></tr></thead>
+    <tbody id="liveRows"></tbody>
+  </table></div>
+  <h3>Show-level costs</h3>
+  <div class="form-grid">
+    <div class="field"><label for="liveTier">Commission tier</label><select id="liveTier"><option value="0">Standard ($0 – $14,999 / 4 weeks)</option><option value="1">Tier 1 ($15,000 – $34,999 / 4 weeks)</option><option value="2">Tier 2 ($35,000 – $49,999 / 4 weeks)</option><option value="3">Tier 3 ($50,000 – $99,999 / 4 weeks)</option><option value="4">Tier 4 ($100,000 – $249,999 / 4 weeks)</option><option value="5">Tier 5 ($250,000 – $499,999 / 4 weeks)</option><option value="6">Tier 6 ($500,000+ / 4 weeks)</option></select></div>
+    <div class="field"><label for="liveVertical">Vertical for unmapped categories</label><select id="liveVertical"><option value="">Match my Seller Hub rate card…</option><option value="Sports">Sports</option><option value="TCG">TCG</option><option value="Fashion">Fashion</option><option value="Other Collectibles">Other Collectibles</option><option value="Coins">Coins</option><option value="Other">Other</option></select><div class="hint">Used only for categories whose vertical is not named on the public rate card, above Standard tier.</div></div>
+    <div class="field"><label for="gwCount">Giveaways (count)</label><input id="gwCount" type="number" min="0" step="1" value="0"></div>
+    <div class="field"><label for="gwItem">Avg giveaway item cost ($)</label><input id="gwItem" type="number" min="0" step="0.01" value="0"></div>
+    <div class="field"><label for="gwShip">Avg giveaway shipping ($)</label><input id="gwShip" type="number" min="0" step="0.01" value="0"><div class="hint">Sellers pay shipping on physical giveaways.</div></div>
+    <div class="field"><label for="adSpend">Promoted Show / ad spend ($)</label><input id="adSpend" type="number" min="0" step="0.01" value="0"></div>
+    <div class="field"><label for="liveTax">Buyer sales tax rate for processing base (%)</label><input id="liveTax" type="number" min="0" step="0.1" value="8.0"></div>
+    <div class="field"><label for="liveSubsidy">Seller shipping subsidy, whole show ($)</label><input id="liveSubsidy" type="number" min="0" step="0.01" value="0"></div>
+  </div>
+  <label class="check"><input type="checkbox" id="liveHighValue"><span>Apply high-value rule to eligible spots priced over $1,500 (not valid for sports breaks)</span></label>
+  <div class="kpi-grid" style="margin-top:14px">
+    <div class="kpi"><div class="kpi-label">Gross sales (GMV)</div><div class="kpi-val" id="liveGmv">—</div></div>
+    <div class="kpi"><div class="kpi-label">Whatnot + processing fees</div><div class="kpi-val" id="liveFees">—</div></div>
+    <div class="kpi"><div class="kpi-label">COGS &amp; show costs</div><div class="kpi-val" id="liveCosts">—</div></div>
+    <div class="kpi"><div class="kpi-label">Actual net profit</div><div class="kpi-val" id="liveNet">—</div></div>
+    <div class="kpi"><div class="kpi-label">Net margin</div><div class="kpi-val" id="liveMargin">—</div></div>
+    <div class="kpi"><div class="kpi-label">Break-even avg price / spot</div><div class="kpi-val" id="liveBreakEven">—</div></div>
+  </div>
+  <p class="note" id="liveNote"></p>
+</section>
+
+<section id="fees">
+  <h2>2026 Official Whatnot US Seller Fee Reference</h2>
+  <p class="sub">Commission rates by vertical and four-week sales tier, from the official Whatnot seller fees article (updated December 09, 2026; tiered structure effective September 21, 2026). Verified 2026-12-28.</p>
+  <div class="table-scroll"><table id="tierTable">
+<thead><tr><th>Vertical (US, 4-week total sales)</th><th>Standard<br><span class="note">$0 – $14,999</span></th><th>Tier 1<br><span class="note">$15,000 – $34,999</span></th><th>Tier 2<br><span class="note">$35,000 – $49,999</span></th><th>Tier 3<br><span class="note">$50,000 – $99,999</span></th><th>Tier 4<br><span class="note">$100,000 – $249,999</span></th><th>Tier 5<br><span class="note">$250,000 – $499,999</span></th><th>Tier 6<br><span class="note">$500,000+</span></th></tr></thead>
+<tbody><tr><td><strong>Sports</strong></td><td class="mono">8.00%</td><td class="mono">7.75%</td><td class="mono">7.50%</td><td class="mono">7.25%</td><td class="mono">7.00%</td><td class="mono">6.75%</td><td class="mono">6.50%</td></tr><tr><td><strong>TCG</strong></td><td class="mono">8.00%</td><td class="mono">7.75%</td><td class="mono">7.50%</td><td class="mono">7.25%</td><td class="mono">7.00%</td><td class="mono">6.75%</td><td class="mono">6.50%</td></tr><tr><td><strong>Fashion</strong></td><td class="mono">8.00%</td><td class="mono">7.00%</td><td class="mono">6.50%</td><td class="mono">5.50%</td><td class="mono">5.00%</td><td class="mono">4.50%</td><td class="mono">4.50%</td></tr><tr><td><strong>Other Collectibles</strong></td><td class="mono">8.00%</td><td class="mono">7.25%</td><td class="mono">6.50%</td><td class="mono">6.00%</td><td class="mono">5.00%</td><td class="mono">5.00%</td><td class="mono">5.00%</td></tr><tr><td><strong>Coins</strong></td><td class="mono">4.00%</td><td class="mono">3.90%</td><td class="mono">3.80%</td><td class="mono">3.70%</td><td class="mono">3.60%</td><td class="mono">3.55%</td><td class="mono">3.50%</td></tr><tr><td><strong>Other</strong></td><td class="mono">8.00%</td><td class="mono">7.00%</td><td class="mono">6.50%</td><td class="mono">5.50%</td><td class="mono">4.00%</td><td class="mono">4.00%</td><td class="mono">4.00%</td></tr></tbody></table></div>
+  <div class="table-scroll" style="margin-top:12px"><table id="rulesTable" style="min-width:520px">
+    <thead><tr><th>Rule</th><th>Official US detail</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>Commission base</td><td>Sale price of the item only. Shipping and taxes paid by the buyer are not included.</td><td><a href="https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees" target="_blank" rel="noopener">Seller fees</a></td></tr>
+      <tr><td>Payment processing</td><td>US: 2.9% + $0.30 per transaction, on the total order value paid by the buyer, including item price, buyer-paid shipping, and taxes.</td><td><a href="https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees" target="_blank" rel="noopener">Seller fees</a></td></tr>
+      <tr><td>Coins &amp; Money</td><td>Reduced commission rate (US Standard tier 4.00%). Eligible live shows: Coins &amp; Bullion, Paper Money &amp; Currency, Gold Nuggets, Ancient Coins.</td><td><a href="https://help.whatnot.com/hc/en-us/articles/14477076380941-Reduced-commission-on-Coins-Money" target="_blank" rel="noopener">Coins &amp; Money</a></td></tr>
+      <tr><td>High-value orders</td><td>Since January 14, 2026: 0% commission on the portion of the sale price over $1,500 on individual orders in Comics &amp; Anime, Toys &amp; Hobbies, Coins &amp; Money, Trading Card Games, Entertainment Cards, Sports Singles, Bags &amp; Accessories and Jewelry &amp; Watches. Sports breaks and Surprise Products excluded. Limited-time promotion.</td><td><a href="https://help.whatnot.com/hc/en-us/articles/27912945518733-Reduced-Commission-on-High-Value-Orders" target="_blank" rel="noopener">High-value orders</a></td></tr>
+      <tr><td>Giveaways</td><td>Sellers are responsible for shipping costs for physical giveaway items.</td><td><a href="https://help.whatnot.com/hc/articles/11329417780365" target="_blank" rel="noopener">Giveaways</a></td></tr>
+      <tr><td>Promoted Shows</td><td>Charged after the show ends, only for delivered buyer impressions within your budget. Enter your actual spend.</td><td><a href="https://help.whatnot.com/hc/en-us/articles/34443991672589-Promote-Tools" target="_blank" rel="noopener">Promote Tools</a></td></tr>
+      <tr><td>Tax on Whatnot fees</td><td>Whatnot collects sales tax on its fees from sellers in certain states (for example TX on processing fees). Depends on seller location; not included by default.</td><td><a href="https://help.whatnot.com/hc/en-us/articles/32083195713421-Taxes-on-Whatnot-commissions-and-fees" target="_blank" rel="noopener">Taxes on fees</a></td></tr>
+      <tr><td>Premier Shop</td><td>As of November 1, 2026, Premier Shop no longer includes a 10% commission discount in tiered markets.</td><td><a href="https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees" target="_blank" rel="noopener">Seller fees</a></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The public rate card names six verticals but does not list which categories sit in Fashion, Other Collectibles or Other. At the Standard tier every non-Coins vertical is 8.00%, so the Standard rate is the same for every category. Above Standard tier, pick the vertical shown on your Seller Hub rate card.</p>
+</section>
+
+<section id="cats">
+  <h2>Category Fee Guides</h2>
+  <div class="dir-grid">
+    <a class="dir-card" href="categories/sports-cards.html"><span>Sports Cards</span><span class="dir-rate">8.00%</span></a><a class="dir-card" href="categories/pokemon-tcg.html"><span>Pokémon &amp; TCG Cards</span><span class="dir-rate">8.00%</span></a><a class="dir-card" href="categories/coins-and-money.html"><span>Coins &amp; Money</span><span class="dir-rate">4.00%</span></a><a class="dir-card" href="categories/sneakers-and-streetwear.html"><span>Sneakers &amp; Streetwear</span><span class="dir-rate">8.00%</span></a><a class="dir-card" href="categories/vintage-clothing.html"><span>Vintage &amp; Thrift Clothing</span><span class="dir-rate">8.00%</span></a><a class="dir-card" href="categories/comics.html"><span>Comics &amp; Manga</span><span class="dir-rate">8.00%</span></a><a class="dir-card" href="categories/electronics.html"><span>Electronics</span><span class="dir-rate">8.00%</span></a><a class="dir-card" href="categories/funko-and-toys.html"><span>Funko &amp; Collectible Toys</span><span class="dir-rate">8.00%</span></a><a class="dir-card" href="categories/entertainment-cards.html"><span>Entertainment Cards</span><span class="dir-rate">8.00%</span></a><a class="dir-card" href="categories/bags-and-accessories.html"><span>Bags &amp; Accessories</span><span class="dir-rate">8.00%</span></a><a class="dir-card" href="categories/jewelry-and-watches.html"><span>Jewelry &amp; Watches</span><span class="dir-rate">8.00%</span></a>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>Whatnot Seller Fee FAQ</h2>
+  <div class="faq"><details open><summary>How much does Whatnot charge sellers in 2026?</summary><p>For US sellers on the Standard tier (under $15,000 in total sales over four weeks), Whatnot commission is 8% of the item sale price in every vertical except Coins, which is 4%. Payment processing is separate: 2.9% of the total order value paid by the buyer (item price + buyer-paid shipping + taxes) plus $0.30 per transaction.</p></details><details open><summary>Is the 2.9% + $0.30 processing fee charged on shipping and tax?</summary><p>Yes. Whatnot states that payment processing fees are calculated on the total order value paid by the buyer, including the item price, buyer-paid shipping, and taxes, plus a fixed transaction fee. Commission, by contrast, is calculated on the sale price of the item only.</p></details><details open><summary>How do the September 2026 tiered commission rates work?</summary><p>Since September 21, 2026, your total sales across all categories in a four-week period set a tier, and that tier sets next period&#x27;s commission rate for each vertical. US rates fall as low as 6.50% for Sports and TCG, 5.00% for Other Collectibles, 4.50% for Fashion, 4.00% for Other and 3.50% for Coins at Tier 6 ($500,000+).</p></details><details open><summary>Who pays shipping on Whatnot giveaways?</summary><p>Sellers do. Whatnot states that sellers are responsible for shipping costs for physical giveaway items, including international shipping if enabled, and the cost is deducted from the seller&#x27;s Whatnot balance when the giveaway is run.</p></details></div>
+</section>
+<section class="cta-box" id="tools">
+  <h2 style="margin-top:0">Reconcile every Whatnot show offline</h2>
+  <p class="sub">Export the CSV worksheet, then match payouts, COGS, missing receipts and multi-currency sales in offline desktop toolkits from Jess Dev Tools. Files stay on your computer.</p>
+  <div class="cta-actions">
+    <a class="btn btn-emerald" href="https://jess-dev-tools.myshoppex.io/product/indie-saas-annual-p-l-expense-categorizer-missing-receipt-auditor-cli-v1-0-early-bird-24-value-34" target="_blank" rel="noopener">Annual P&amp;L + Missing-Receipt Auditor ($24) ↗</a>
+    <a class="btn btn-outline" href="https://jess-dev-tools.myshoppex.io/product/excel-reconciliation-cleaning-automation-toolkit" target="_blank" rel="noopener">Excel Reconciliation Toolkit ($19) ↗</a>
+    <a class="btn btn-outline" href="https://jess-dev-tools.myshoppex.io/product/multi-currency-vat-gst-sales-tax-invoice-expense-ledger-pack-v1-0-early-bird-22-value-32" target="_blank" rel="noopener">Multi-Currency VAT/GST Ledger ($22) ↗</a>
+    <a class="btn btn-outline" href="https://jess-dev-tools.myshoppex.io/product/all-access-complete-mega-bundle-v2-0-every-offline-tool-n8n-workflow-129-value-397-save-68" target="_blank" rel="noopener">$129 All-Access Mega Bundle (30 Tools) ↗</a>
+  </div>
+</section>
+<script>
+
+(function () {
+  const DATA = {"categories": [{"slug": "sports-cards", "name": "Sports Cards", "vertical": "Sports", "high_value": "singles_only"}, {"slug": "pokemon-tcg", "name": "Pokémon & TCG Cards", "vertical": "TCG", "high_value": "yes"}, {"slug": "coins-and-money", "name": "Coins & Money", "vertical": "Coins", "high_value": "yes"}, {"slug": "sneakers-and-streetwear", "name": "Sneakers & Streetwear", "vertical": null, "high_value": "no"}, {"slug": "vintage-clothing", "name": "Vintage & Thrift Clothing", "vertical": null, "high_value": "no"}, {"slug": "comics", "name": "Comics & Manga", "vertical": null, "high_value": "yes"}, {"slug": "electronics", "name": "Electronics", "vertical": null, "high_value": "no"}, {"slug": "funko-and-toys", "name": "Funko & Collectible Toys", "vertical": null, "high_value": "yes"}, {"slug": "entertainment-cards", "name": "Entertainment Cards", "vertical": null, "high_value": "yes"}, {"slug": "bags-and-accessories", "name": "Bags & Accessories", "vertical": null, "high_value": "yes"}, {"slug": "jewelry-and-watches", "name": "Jewelry & Watches", "vertical": null, "high_value": "yes"}], "rates": {"Sports": [8, 7.75, 7.5, 7.25, 7, 6.75, 6.5], "TCG": [8, 7.75, 7.5, 7.25, 7, 6.75, 6.5], "Fashion": [8, 7, 6.5, 5.5, 5, 4.5, 4.5], "Other Collectibles": [8, 7.25, 6.5, 6, 5, 5, 5], "Coins": [4, 3.9, 3.8, 3.7, 3.6, 3.55, 3.5], "Other": [8, 7, 6.5, 5.5, 4, 4, 4]}, "tiers": ["Standard", "Tier 1", "Tier 2", "Tier 3", "Tier 4", "Tier 5", "Tier 6"]};
+  const CATS = DATA.categories, RATES = DATA.rates;
+  const PP = 0.029, PF = 0.30, HV = 1500;
+  const $ = (id) => document.getElementById(id);
+  const num = (id) => { const v = parseFloat($(id).value); return isFinite(v) && v > 0 ? v : 0; };
+  const usd = (x) => (x < 0 ? '-$' : '$') + Math.abs(x).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const pc = (x) => (isFinite(x) ? x.toFixed(2) + '%' : '—');
+  const catBySlug = (s) => CATS.find((c) => c.slug === s) || CATS[0];
+
+  function rateFor(cat, tierIdx, chosenVertical) {
+    if (cat.vertical) return { rate: RATES[cat.vertical][tierIdx], vertical: cat.vertical, assumed: false };
+    if (tierIdx === 0) return { rate: 8.0, vertical: 'Any non-Coins vertical', assumed: false };
+    if (chosenVertical) return { rate: RATES[chosenVertical][tierIdx], vertical: chosenVertical, assumed: false };
+    return { rate: 8.0, vertical: null, assumed: true };
+  }
+  function commission(price, ratePct, hv) {
+    const base = hv ? Math.min(price, HV) : price;
+    return base * ratePct / 100;
+  }
+
+  function showTab(live) {
+    $('single').hidden = live; $('live').hidden = !live;
+    $('tabSingle').classList.toggle('active', !live); $('tabLive').classList.toggle('active', live);
+    $('tabSingle').setAttribute('aria-selected', String(!live)); $('tabLive').setAttribute('aria-selected', String(live));
+  }
+  $('tabSingle').addEventListener('click', () => showTab(false));
+  $('tabLive').addEventListener('click', () => showTab(true));
+
+  function syncVerticalUI() {
+    const cat = catBySlug($('category').value);
+    const tierIdx = parseInt($('tier').value, 10) || 0;
+    const sel = $('vertical');
+    if (cat.vertical) {
+      sel.value = cat.vertical; sel.disabled = true;
+      $('verticalHint').textContent = 'Rate card vertical: ' + cat.vertical + '.';
+    } else {
+      sel.disabled = false;
+      $('verticalHint').textContent = tierIdx === 0
+        ? 'Standard tier: 8.00% in every non-Coins vertical.'
+        : 'Above Standard tier, rates differ by vertical. Pick the vertical on your Seller Hub rate card.';
+    }
+    const hv = $('highValue');
+    if (cat.high_value === 'yes') { hv.disabled = false; $('highValueLabel').textContent = 'Apply high-value rule: 0% commission on the portion of the sale price over $1,500 (eligible category; limited-time promotion)'; }
+    else if (cat.high_value === 'singles_only') { hv.disabled = false; $('highValueLabel').textContent = 'Apply high-value rule (Sports Singles only — sports breaks and Surprise Products are excluded)'; }
+    else { hv.checked = false; hv.disabled = true; $('highValueLabel').textContent = 'High-value 0% rule: this category is not listed as eligible'; }
+  }
+
+  function calcSingle() {
+    const cat = catBySlug($('category').value);
+    const tierIdx = parseInt($('tier').value, 10) || 0;
+    const rf = rateFor(cat, tierIdx, $('vertical').value);
+    const r = rf.rate / 100;
+    const P = num('price'), S = num('shipping'), t = num('taxRate') / 100;
+    const cogs = num('cogs'), pack = num('packaging'), sub = num('subsidy'), give = num('giveaway');
+    const ret = Math.min(num('returnRate'), 99) / 100;
+    const hv = !$('highValue').disabled && $('highValue').checked;
+    const comm = commission(P, rf.rate, hv);
+    const tax = (P + S) * t;
+    const procBase = P + S + tax;
+    const proc = procBase * PP + PF;
+    const fees = comm + proc;
+    const fixed = cogs + pack + sub + give;
+    const kept = (1 - ret) * (P - fees);
+    const net = kept - fixed;
+    const retAdj = kept - (P - fees);
+    $('bPrice').textContent = usd(P);
+    $('bRate').textContent = rf.rate.toFixed(2) + '%' + (hv && P > HV ? ' on first $1,500' : '');
+    $('commission').textContent = usd(comm);
+    $('bTax').textContent = usd(tax);
+    $('bProcBase').textContent = usd(procBase);
+    $('processing').textContent = usd(proc);
+    $('bFees').textContent = usd(fees);
+    $('totalFees').textContent = usd(fees);
+    $('effectiveFee').textContent = P > 0 ? pc(fees / P * 100) : '—';
+    $('bCogs').textContent = usd(cogs); $('bPack').textContent = usd(pack); $('bSub').textContent = usd(sub); $('bGive').textContent = usd(give);
+    $('bRet').textContent = usd(retAdj);
+    $('netProfit').textContent = usd(net); $('bNet').textContent = usd(net);
+    $('netProfit').className = 'kpi-val ' + (net >= 0 ? 'good' : 'bad');
+    $('netMargin').textContent = P > 0 ? pc(net / P * 100) : '—';
+    $('roi').textContent = fixed > 0 ? pc(net / fixed * 100) : '—';
+    let be = null;
+    if (1 - ret > 0) {
+      const k = PP * (1 + t);
+      const target = fixed / (1 - ret);
+      const p1 = (target + k * S + PF) / (1 - r - k);
+      if (!hv || p1 <= HV) be = p1;
+      else be = (target + rf.rate / 100 * HV + k * S + PF) / (1 - k);
+      if (be < 0) be = null;
+    }
+    $('breakEven').textContent = be === null ? '—' : usd(be);
+    let note = 'Commission rate: ' + rf.rate.toFixed(2) + '% (' + DATA.tiers[tierIdx] + ', ' + (rf.vertical || 'vertical not selected') + ').';
+    if (rf.assumed) note += ' Select your vertical above — showing the Standard 8.00% until you do.';
+    $('rateNote').textContent = note;
+    window.__single = { commission: comm, processing: proc, fees: fees, net: net, be: be, rate: rf.rate, category: cat.slug };
+  }
+
+  ['category', 'tier'].forEach((id) => $(id).addEventListener('change', () => { syncVerticalUI(); calcSingle(); }));
+  ['vertical', 'highValue'].forEach((id) => $(id).addEventListener('change', calcSingle));
+  ['price', 'shipping', 'taxRate', 'cogs', 'packaging', 'subsidy', 'giveaway', 'returnRate'].forEach((id) => $(id).addEventListener('input', calcSingle));
+  $('vertical').addEventListener('change', () => { calcLive(); });
+
+  const rowsEl = $('liveRows');
+  function rowHtml(d) {
+    d = d || { name: '', cat: 'sports-cards', units: 1, price: 0, cogs: 0, ship: 4.99, supplies: 0 };
+    const opts = CATS.map((c) => '<option value="' + c.slug + '"' + (c.slug === d.cat ? ' selected' : '') + '>' + c.name.replace('&', '&amp;') + '</option>').join('');
+    return '<tr class="live-row">' +
+      '<td><input type="text" class="r-name" value="' + String(d.name).replace(/"/g, '&quot;') + '" aria-label="Box or lot name"></td>' +
+      '<td><select class="r-cat" aria-label="Category">' + opts + '</select></td>' +
+      '<td><input type="number" class="r-units" min="0" step="1" value="' + d.units + '" aria-label="Units sold"></td>' +
+      '<td><input type="number" class="r-price" min="0" step="0.01" value="' + d.price + '" aria-label="Average price"></td>' +
+      '<td><input type="number" class="r-cogs" min="0" step="0.01" value="' + d.cogs + '" aria-label="COGS"></td>' +
+      '<td><input type="number" class="r-ship" min="0" step="0.01" value="' + d.ship + '" aria-label="Buyer shipping"></td>' +
+      '<td><input type="number" class="r-sup" min="0" step="0.01" value="' + d.supplies + '" aria-label="Supplies"></td>' +
+      '<td class="mono r-sales">—</td>' +
+      '<td><button type="button" class="btn btn-danger r-del" aria-label="Remove row">✕</button></td></tr>';
+  }
+  const SAMPLE = [
+    { name: 'Hobby Box A - team spots', cat: 'sports-cards', units: 30, price: 22, cogs: 420, ship: 4.47, supplies: 9 },
+    { name: 'Hobby Box B - random teams', cat: 'sports-cards', units: 30, price: 16, cogs: 330, ship: 4.47, supplies: 9 },
+    { name: 'Pokemon ETB break', cat: 'pokemon-tcg', units: 12, price: 28, cogs: 210, ship: 4.85, supplies: 6 },
+    { name: 'Silver coin lots', cat: 'coins-and-money', units: 10, price: 35, cogs: 260, ship: 5.25, supplies: 4 },
+  ];
+  function addRow(d) { rowsEl.insertAdjacentHTML('beforeend', rowHtml(d)); }
+  function v(tr, cls) { const x = parseFloat(tr.querySelector(cls).value); return isFinite(x) && x > 0 ? x : 0; }
+
+  function calcLive() {
+    const tierIdx = parseInt($('liveTier').value, 10) || 0;
+    const chosen = $('liveVertical').value;
+    const t = num('liveTax') / 100;
+    const hv = $('liveHighValue').checked;
+    let gmv = 0, fees = 0, comm = 0, proc = 0, cogs = 0, supplies = 0, units = 0, shipWeighted = 0, rateWeighted = 0, assumed = false;
+    const detail = [];
+    rowsEl.querySelectorAll('tr.live-row').forEach((tr) => {
+      const cat = catBySlug(tr.querySelector('.r-cat').value);
+      const rf = rateFor(cat, tierIdx, chosen);
+      if (rf.assumed) assumed = true;
+      const u = v(tr, '.r-units'), p = v(tr, '.r-price'), s = v(tr, '.r-ship');
+      const sales = u * p;
+      const eligible = hv && cat.high_value === 'yes';
+      const c = u * commission(p, rf.rate, eligible);
+      const pr = u * (((p + s) * (1 + t)) * PP + PF);
+      tr.querySelector('.r-sales').textContent = usd(sales);
+      gmv += sales; comm += c; proc += pr; fees += c + pr;
+      cogs += v(tr, '.r-cogs'); supplies += v(tr, '.r-sup'); units += u;
+      shipWeighted += u * s; rateWeighted += u * rf.rate / 100;
+      detail.push({ name: tr.querySelector('.r-name').value, category: cat.name, units: u, price: p, cogs: v(tr, '.r-cogs'), ship: s, supplies: v(tr, '.r-sup'), rate: rf.rate, sales: sales, commission: c, processing: pr });
+    });
+    const give = num('gwCount') * (num('gwItem') + num('gwShip'));
+    const ads = num('adSpend'), subsidy = num('liveSubsidy');
+    const costs = cogs + supplies + give + ads + subsidy;
+    const net = gmv - fees - costs;
+    $('liveGmv').textContent = usd(gmv);
+    $('liveFees').textContent = usd(fees);
+    $('liveCosts').textContent = usd(costs);
+    $('liveNet').textContent = usd(net);
+    $('liveNet').className = 'kpi-val ' + (net >= 0 ? 'good' : 'bad');
+    $('liveMargin').textContent = gmv > 0 ? pc(net / gmv * 100) : '—';
+    let be = null;
+    if (units > 0 && !hv) {
+      const k = PP * (1 + t);
+      const denom = units - rateWeighted - k * units;
+      if (denom > 0) be = (costs + k * shipWeighted + PF * units) / denom;
+    }
+    $('liveBreakEven').textContent = be === null ? (hv ? 'n/a with high-value rule' : '—') : usd(be);
+    $('liveNote').textContent = units + ' units/spots · commission ' + usd(comm) + ' · processing ' + usd(proc) + ' · giveaways ' + usd(give) + (assumed ? ' · Some rows use an unmapped category above Standard tier: pick a vertical.' : '');
+    window.__live = { gmv: gmv, fees: fees, comm: comm, proc: proc, costs: costs, net: net, margin: gmv > 0 ? net / gmv * 100 : null, be: be, units: units, detail: detail, give: give, ads: ads, subsidy: subsidy };
+  }
+
+  $('addRow').addEventListener('click', () => { addRow(); calcLive(); });
+  $('loadSample').addEventListener('click', () => { rowsEl.innerHTML = ''; SAMPLE.forEach(addRow); calcLive(); });
+  $('clearRows').addEventListener('click', () => { rowsEl.innerHTML = ''; calcLive(); });
+  rowsEl.addEventListener('input', calcLive);
+  rowsEl.addEventListener('change', calcLive);
+  rowsEl.addEventListener('click', (ev) => { const b = ev.target.closest('.r-del'); if (b) { b.closest('tr').remove(); calcLive(); } });
+  ['liveTier', 'liveVertical', 'liveHighValue'].forEach((id) => $(id).addEventListener('change', calcLive));
+  ['gwCount', 'gwItem', 'gwShip', 'adSpend', 'liveTax', 'liveSubsidy'].forEach((id) => $(id).addEventListener('input', calcLive));
+
+  function csvCell(x) { const s = String(x); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; }
+  $('exportCsv').addEventListener('click', () => {
+    calcLive();
+    const L = window.__live;
+    const lines = [['Box/Lot', 'Category', 'Units/Spots Sold', 'Avg Price/Spot', 'Row Sales', 'Commission Rate %', 'Commission', 'Processing', 'Box/Lot COGS', 'Buyer Shipping/Order', 'Supplies'].join(',')];
+    L.detail.forEach((d) => lines.push([d.name, d.category, d.units, d.price.toFixed(2), d.sales.toFixed(2), d.rate.toFixed(2), d.commission.toFixed(2), d.processing.toFixed(2), d.cogs.toFixed(2), d.ship.toFixed(2), d.supplies.toFixed(2)].map(csvCell).join(',')));
+    lines.push('');
+    lines.push(['Summary', 'Amount'].join(','));
+    [['Gross Sales (GMV)', L.gmv], ['Total Commission', L.comm], ['Total Processing', L.proc], ['Total Whatnot + Processing Fees', L.fees],
+     ['Giveaway Costs', L.give], ['Promoted Show / Ad Spend', L.ads], ['Seller Shipping Subsidy', L.subsidy], ['Total COGS & Show Costs', L.costs],
+     ['Actual Net Profit', L.net], ['Net Margin %', L.margin === null ? 0 : L.margin], ['Break-Even Avg Price per Spot', L.be === null ? 0 : L.be]]
+      .forEach((kv) => lines.push([kv[0], Number(kv[1]).toFixed(2)].map(csvCell).join(',')));
+    lines.push('');
+    lines.push(csvCell('Not tax, accounting, or legal advice. Fees verified 2026-12-28 from help.whatnot.com.'));
+    const csv = lines.join('\n');
+    window.__lastExportedCsv = csv;
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'whatnot-live-break-worksheet-2026.csv';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+
+  const params = new URLSearchParams(location.search);
+  const q = params.get('cat');
+  if (q && CATS.some((c) => c.slug === q)) $('category').value = q;
+  if (params.get('tab') === 'live' || location.hash === '#live') showTab(true);
+  window.addEventListener('hashchange', () => { if (location.hash === '#live') showTab(true); });
+  syncVerticalUI();
+  calcSingle();
+  SAMPLE.forEach(addRow);
+  calcLive();
+})();
+
+</script>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-flex">
+      <div>
+        <strong>Whatnot Seller 2026 Fee &amp; Live Break Profit Calculator</strong> · 100% browser-local · Fees verified 2026-12-28 from the <a href="https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees" target="_blank" rel="noopener">Whatnot Help Center</a>. Independent tool, not affiliated with Whatnot. Not tax, accounting, or legal advice.
+      </div>
+      <div>
+        <a href="index.html">Calculator</a> · <a href="categories/index.html">Category Fees</a> · <a href="llms.txt">llms.txt</a> · <a href="https://jess-dev-tools.myshoppex.io" target="_blank" rel="noopener">Jess Dev Tools</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
