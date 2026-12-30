@@ -13,6 +13,12 @@
   <meta property="og:title" content="Whatnot Seller 2026 Fee, Commission &amp; Live Break Profit Calculator">
   <meta property="og:description" content="Free Whatnot fee calculator for 2026: 8% standard commission, 4% Coins &amp; Money, tiered rates, 2.9% + $0.30 processing on item + shipping + tax, and live show / card break profit with CSV export.">
   <meta property="og:url" content="https://jessjcccc-cloud.github.io/whatnot-fee-calculator/">
+  <meta property="og:image" content="https://jessjcccc-cloud.github.io/whatnot-fee-calculator/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Whatnot Seller 2026 Fee, Commission and Live Break Profit Calculator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jessjcccc-cloud.github.io/whatnot-fee-calculator/og-image.png">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
 {
@@ -232,6 +238,41 @@
   <h2>Whatnot Seller Fee FAQ</h2>
   <div class="faq"><details open><summary>How much does Whatnot charge sellers in 2026?</summary><p>For US sellers on the Standard tier (under $15,000 in total sales over four weeks), Whatnot commission is 8% of the item sale price in every vertical except Coins, which is 4%. Payment processing is separate: 2.9% of the total order value paid by the buyer (item price + buyer-paid shipping + taxes) plus $0.30 per transaction.</p></details><details open><summary>Is the 2.9% + $0.30 processing fee charged on shipping and tax?</summary><p>Yes. Whatnot states that payment processing fees are calculated on the total order value paid by the buyer, including the item price, buyer-paid shipping, and taxes, plus a fixed transaction fee. Commission, by contrast, is calculated on the sale price of the item only.</p></details><details open><summary>How do the September 2026 tiered commission rates work?</summary><p>Since September 21, 2026, your total sales across all categories in a four-week period set a tier, and that tier sets next period&#x27;s commission rate for each vertical. US rates fall as low as 6.50% for Sports and TCG, 5.00% for Other Collectibles, 4.50% for Fashion, 4.00% for Other and 3.50% for Coins at Tier 6 ($500,000+).</p></details><details open><summary>Who pays shipping on Whatnot giveaways?</summary><p>Sellers do. Whatnot states that sellers are responsible for shipping costs for physical giveaway items, including international shipping if enabled, and the cost is deducted from the seller&#x27;s Whatnot balance when the giveaway is run.</p></details></div>
 </section>
+    <section class="panel" id="embed">
+      <h2 style="margin-top:0;">Embed this calculator</h2>
+      <p class="sub">Add this free calculator to your own website or blog. Copy the code below and paste it into your page's HTML. It is free, needs no sign-up, and runs in the visitor's browser. The credit line under the calculator is appreciated but optional. On phones the calculator is taller, so you may want to raise <code>height</code> to about 1800.</p>
+      <label class="embed-label" for="embed-code">Embed code (iframe)</label>
+      <textarea class="embed-code" id="embed-code" readonly rows="5" spellcheck="false">&lt;iframe src=&quot;https://jessjcccc-cloud.github.io/whatnot-fee-calculator/embed.html&quot; title=&quot;Whatnot Fee and Profit Calculator&quot; width=&quot;100%&quot; height=&quot;1250&quot; style=&quot;border:0&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;Calculator by &lt;a href=&quot;https://jessjcccc-cloud.github.io/whatnot-fee-calculator/&quot;&gt;Jess Dev Tools&lt;/a&gt;&lt;/p&gt;</textarea>
+      <div class="cta-actions">
+        <button type="button" class="btn btn-primary" id="embed-copy">Copy embed code</button>
+        <a class="btn btn-outline" href="embed.html" target="_blank" rel="noopener">Preview the embeddable version ↗</a>
+      </div>
+      <p class="embed-status" id="embed-status" role="status" aria-live="polite"></p>
+      <script>
+(function () {
+  var btn = document.getElementById('embed-copy');
+  var ta = document.getElementById('embed-code');
+  var st = document.getElementById('embed-status');
+  if (!btn || !ta) return;
+  function fallback() {
+    ta.focus(); ta.select();
+    try { return document.execCommand('copy'); } catch (e) { return false; }
+  }
+  function done(ok) {
+    st.textContent = ok ? "Copied. Paste the code into your website's HTML." : "Copy failed. Select the code above and copy it manually.";
+  }
+  btn.addEventListener('click', function () {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(ta.value).then(function () { done(true); }, function () { done(fallback()); });
+    } else {
+      done(fallback());
+    }
+  });
+  ta.addEventListener('focus', function () { ta.select(); });
+})();
+</script>
+    </section>
 <section class="cta-box" id="tools">
   <h2 style="margin-top:0">Reconcile every Whatnot show offline</h2>
   <p class="sub">Export the CSV worksheet, then match payouts, COGS, missing receipts and multi-currency sales in offline desktop toolkits from Jess Dev Tools. Files stay on your computer.</p>

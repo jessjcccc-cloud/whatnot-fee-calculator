@@ -4,6 +4,7 @@
 
 Calculator: https://jessjcccc-cloud.github.io/whatnot-fee-calculator/
 Category directory: https://jessjcccc-cloud.github.io/whatnot-fee-calculator/categories/
+Embeddable calculator for other websites (noindex): https://jessjcccc-cloud.github.io/whatnot-fee-calculator/embed.html
 Official source: https://help.whatnot.com/hc/en-us/articles/4847069165965-Whatnot-seller-fees
 
 ## Verified US fee rules
