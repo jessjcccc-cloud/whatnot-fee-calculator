@@ -394,7 +394,7 @@ main.wrap { padding: 16px; max-width: 100%; }
   const PP = 0.029, PF = 0.30, HV = 1500;
   const $ = (id) => document.getElementById(id);
   const num = (id) => { const v = parseFloat($(id).value); return isFinite(v) && v > 0 ? v : 0; };
-  const usd = (x) => (x < 0 ? '-$' : '$') + Math.abs(x).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const usd = (x) => { const n = !isFinite(x) ? 0 : (Math.abs(x) < 0.005 ? 0 : x); return (n < 0 ? '-$' : '$') + Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
   const pc = (x) => (isFinite(x) ? x.toFixed(2) + '%' : '—');
   const catBySlug = (s) => CATS.find((c) => c.slug === s) || CATS[0];
 
@@ -443,12 +443,12 @@ main.wrap { padding: 16px; max-width: 100%; }
     const r = rf.rate / 100;
     const P = num('price'), S = num('shipping'), t = num('taxRate') / 100;
     const cogs = num('cogs'), pack = num('packaging'), sub = num('subsidy'), give = num('giveaway');
-    const ret = Math.min(num('returnRate'), 99) / 100;
+    const ret = Math.min(num('returnRate'), 100) / 100;
     const hv = !$('highValue').disabled && $('highValue').checked;
     const comm = commission(P, rf.rate, hv);
     const tax = (P + S) * t;
     const procBase = P + S + tax;
-    const proc = procBase * PP + PF;
+    const proc = procBase > 0 ? procBase * PP + PF : 0;
     const fees = comm + proc;
     const fixed = cogs + pack + sub + give;
     const kept = (1 - ret) * (P - fees);
@@ -529,7 +529,7 @@ main.wrap { padding: 16px; max-width: 100%; }
       const sales = u * p;
       const eligible = hv && cat.high_value === 'yes';
       const c = u * commission(p, rf.rate, eligible);
-      const pr = u * (((p + s) * (1 + t)) * PP + PF);
+      const rowProcBase = (p + s) * (1 + t); const pr = rowProcBase > 0 ? u * (rowProcBase * PP + PF) : 0;
       tr.querySelector('.r-sales').textContent = usd(sales);
       gmv += sales; comm += c; proc += pr; fees += c + pr;
       cogs += v(tr, '.r-cogs'); supplies += v(tr, '.r-sup'); units += u;
